@@ -74,7 +74,8 @@ To deliver that experience you need:
 ## Installation
 
 ```bash
-pip install tiny-stream
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-stream.git
 ```
 
 Or from source:
