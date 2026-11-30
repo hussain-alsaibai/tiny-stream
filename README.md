@@ -75,7 +75,7 @@ To deliver that experience you need:
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-stream.git
+pip install git+https://github.com/hussain-alsaibai/tiny-stream.git
 ```
 
 Or from source:
